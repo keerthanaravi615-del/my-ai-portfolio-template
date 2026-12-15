@@ -1,0 +1,82 @@
+
+fact_id,subject,topic,fact,difficulty
+1,Python,Python Basics,Python is a high-level programming language,Easy
+2,Python,Python Basics,Python uses indentation to define code blocks,Easy
+3,Python,Python Basics,The print function displays output,Easy
+4,Python,Python Basics,The input function reads user input,Easy
+5,Python,Python Basics,A variable stores a value,Easy
+6,Python,Python Basics,A list is an ordered mutable collection,Medium
+7,Python,Python Basics,A tuple is an ordered immutable collection,Medium
+8,Python,Python Basics,A dictionary stores key value pairs,Medium
+9,Python,Python Basics,The len function returns the number of items,Easy
+10,Python,Python Basics,A for loop iterates over a sequence,Easy
+11,Python,Python Basics,A while loop repeats while its condition is true,Easy
+12,Python,Python Basics,The def keyword defines a function,Easy
+13,Python,Python Basics,The return statement sends a value from a function,Medium
+14,Python,Python Basics,A set stores unique elements,Medium
+15,Python,Python Basics,The append method adds an item to a list,Easy
+16,Python,Python Basics,Exceptions can be handled using try and except,Medium
+17,Python,Python Basics,A class is a blueprint for creating objects,Medium
+18,Python,Python Basics,The init method initializes a new object,Hard
+19,Python,Python Basics,The import statement makes a module available,Easy
+20,Python,Python Basics,A Boolean value is True or False,Easy
+21,DBMS,Database Fundamentals,A database is an organized collection of data,Easy
+22,DBMS,Database Fundamentals,A DBMS is software used to manage databases,Easy
+23,DBMS,Database Fundamentals,SQL is used to query relational databases,Easy
+24,DBMS,Database Fundamentals,A primary key uniquely identifies each row,Easy
+25,DBMS,Database Fundamentals,A foreign key links related tables,Medium
+26,DBMS,Database Fundamentals,A table consists of rows and columns,Easy
+27,DBMS,Database Fundamentals,SELECT retrieves data from a table,Easy
+28,DBMS,Database Fundamentals,INSERT adds new rows to a table,Easy
+29,DBMS,Database Fundamentals,UPDATE modifies existing rows,Easy
+30,DBMS,Database Fundamentals,DELETE removes rows from a table,Easy
+31,DBMS,Database Fundamentals,Normalization reduces data redundancy,Medium
+32,DBMS,Database Fundamentals,First Normal Form requires atomic values,Medium
+33,DBMS,Database Fundamentals,A candidate key uniquely identifies a row,Medium
+34,DBMS,Database Fundamentals,A composite key contains multiple attributes,Medium
+35,DBMS,Database Fundamentals,An index can speed up data retrieval,Medium
+36,DBMS,Database Fundamentals,A transaction is a logical unit of work,Medium
+37,DBMS,Database Fundamentals,ACID means Atomicity Consistency Isolation Durability,Hard
+38,DBMS,Database Fundamentals,COMMIT makes transaction changes permanent,Medium
+39,DBMS,Database Fundamentals,ROLLBACK undoes uncommitted changes,Medium
+40,DBMS,Database Fundamentals,A view is a virtual table based on a query,Medium
+41,OS,Operating System Basics,An operating system manages computer resources,Easy
+42,OS,Operating System Basics,The kernel is the core part of an operating system,Easy
+43,OS,Operating System Basics,A process is a program in execution,Easy
+44,OS,Operating System Basics,A thread is a unit of execution within a process,Medium
+45,OS,Operating System Basics,The scheduler selects processes for CPU execution,Medium
+46,OS,Operating System Basics,Multitasking allows multiple tasks to make progress,Easy
+47,OS,Operating System Basics,Virtual memory extends usable memory,Medium
+48,OS,Operating System Basics,Paging divides memory into fixed size blocks,Medium
+49,OS,Operating System Basics,A page fault occurs when a required page is absent,Hard
+50,OS,Operating System Basics,A deadlock occurs when processes wait indefinitely,Hard
+51,OS,Operating System Basics,A mutex provides mutual exclusion,Medium
+52,OS,Operating System Basics,A semaphore is a synchronization mechanism,Medium
+53,OS,Operating System Basics,Context switching changes the running process or thread,Hard
+54,OS,Operating System Basics,A file system organizes and manages files,Easy
+55,OS,Operating System Basics,A device driver communicates with hardware,Medium
+56,OS,Operating System Basics,A system call requests operating system services,Medium
+57,OS,Operating System Basics,The ready state means a process awaits CPU time,Medium
+58,OS,Operating System Basics,The waiting state means a process awaits an event,Medium
+59,OS,Operating System Basics,FIFO scheduling follows arrival order,Medium
+60,OS,Operating System Basics,Round Robin scheduling uses a time quantum,Hard
+61,Computer Networks,Networking Fundamentals,A computer network connects devices to share resources,Easy
+62,Computer Networks,Networking Fundamentals,An IP address identifies a device on a network,Easy
+63,Computer Networks,Networking Fundamentals,A router forwards packets between networks,Easy
+64,Computer Networks,Networking Fundamentals,A switch connects devices in a local network,Easy
+65,Computer Networks,Networking Fundamentals,DNS translates domain names into IP addresses,Easy
+66,Computer Networks,Networking Fundamentals,HTTP transfers web resources,Easy
+67,Computer Networks,Networking Fundamentals,HTTPS protects communication using encryption,Medium
+68,Computer Networks,Networking Fundamentals,TCP provides reliable ordered data delivery,Medium
+69,Computer Networks,Networking Fundamentals,UDP is a connectionless transport protocol,Medium
+70,Computer Networks,Networking Fundamentals,The OSI model has seven layers,Easy
+71,Computer Networks,Networking Fundamentals,The physical layer transmits raw bits,Medium
+72,Computer Networks,Networking Fundamentals,The data link layer handles framing,Medium
+73,Computer Networks,Networking Fundamentals,The network layer handles logical addressing and routing,Medium
+74,Computer Networks,Networking Fundamentals,The transport layer provides end to end communication,Medium
+75,Computer Networks,Networking Fundamentals,A MAC address identifies a network interface,Medium
+76,Computer Networks,Networking Fundamentals,A firewall filters network traffic,Medium
+77,Computer Networks,Networking Fundamentals,A LAN covers a limited geographic area,Easy
+78,Computer Networks,Networking Fundamentals,A WAN connects networks across large areas,Easy
+79,Computer Networks,Networking Fundamentals,DHCP automatically assigns network configuration,Medium
+80,Computer Networks,Networking Fundamentals,A subnet mask separates network and host portions,Hard
