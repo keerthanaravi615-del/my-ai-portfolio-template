@@ -1,0 +1,26 @@
+# INVOICE
+
+**Company Name:** CloudNine Training Services  
+**Address:** 31 College Road, Madurai, Tamil Nadu – 625002
+
+**Invoice Number:** CNTS-5502  
+**Invoice Date:** 14 December 2026  
+**Due Date:** 29 December 2026
+
+**Bill To:** SkillUp Learning Centre  
+**Billing Address:** 9 North Veli Street, Madurai, Tamil Nadu – 625001
+
+| Description | Quantity | Unit Price | Amount |
+|---|---:|---:|---:|
+| Python Training Session | 3 | ₹2,500 | ₹7,500 |
+| Course Materials | 3 | ₹300 | ₹900 |
+
+**Subtotal:** ₹8,400  
+**GST (18%):** ₹1,512  
+**Total Amount:** ₹9,912
+
+**Currency:** INR  
+**Payment Method:** NEFT  
+**Payment Status:** Paid
+
+Thank you for your business.
