@@ -1,4 +1,6 @@
+
 streamlit
-pandas
 groq
 python-dotenv
+pandas
+pymupdf
